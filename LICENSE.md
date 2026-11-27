@@ -14,8 +14,6 @@ Iranian Churn [Dataset]. (2020). UCI Machine Learning Repository. https://doi.or
 
 ## Modificaciones y alcance
 
-El CSV se redistribuye sin modificaciones. Se comprobó que el archivo descargado de Kaggle es idéntico al de UCI mediante comparación directa y SHA-256. La ficha técnica describe comprobaciones preliminares y propuestas de preparación, sin modificar el CSV publicado.
-
-En la inspección preliminar de los metadatos de Kaggle se reportó Apache 2.0; esa declaración no se ha podido verificar nuevamente. Para esta redistribución se utiliza el archivo original de UCI y se respeta la licencia CC BY 4.0 indicada por esa fuente.
+Para esta redistribución se utiliza el archivo original de UCI. La licencia CC BY 4.0 permite compartir y adaptar los datos para cualquier propósito, incluso comercial, siempre que se otorgue el crédito correspondiente, se incluya un enlace a la licencia y se indiquen las modificaciones, si las hubiera.
 
 Esta licencia se refiere al conjunto de datos original. No implica que UCI respalde este repositorio ni el proyecto académico relacionado.
