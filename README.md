@@ -6,23 +6,21 @@ Ficha técnica del conjunto de datos seleccionado como propuesta para el Proyect
 
 En una compañía de telecomunicaciones, identificar a los clientes que podrían abandonar el servicio permite considerar medidas de retención. El problema consiste en clasificar a cada cliente según su permanencia o abandono, a partir de información histórica sobre sus características y el uso del servicio.
 
-Según la documentación, cada registro representa un cliente. Las variables predictoras reúnen información de los primeros nueve meses y la etiqueta corresponde al estado del cliente al finalizar el mes doce. Existe, por tanto, un intervalo de tres meses entre el cierre del periodo de observación y la determinación del objetivo.
+Según la documentación original, cada registro representa un cliente. Las variables predictoras reúnen información de los primeros nueve meses y la etiqueta corresponde al estado del cliente al finalizar el mes doce. Existe, por tanto, un intervalo de tres meses entre el cierre del periodo de observación y la determinación del objetivo.
 
 ## Procedencia y versión
 
 | Campo | Información |
 | --- | --- |
 | Nombre original | Iranian Churn |
-| Plataforma de descarga | [Kaggle](https://www.kaggle.com/datasets/alinoranianesfahani/iranian-churn-dataset) |
-| Fuente original | [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset) |
+| Plataforma y fuente original | [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset) |
 | DOI | [10.24432/C5JW3Z](https://doi.org/10.24432/C5JW3Z) |
 | Publicación original | 8 de abril de 2020 |
-| Fecha de descarga de Kaggle | 23 de noviembre de 2026 |
 | Archivo | [Customer Churn.csv](./Customer%20Churn.csv) |
 | Tamaño | 131 728 bytes |
 | Licencia de la fuente original | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-El CSV obtenido de Kaggle coincide byte por byte con el descargado de UCI. Se conserva el archivo sin modificaciones. El número de versión de la publicación de Kaggle está pendiente de confirmación.
+Para esta ficha se utiliza el archivo original de UCI, sin modificaciones.
 
 SHA-256:
 
@@ -93,11 +91,10 @@ Se propone retirar las repeticiones exactas y conservar las observaciones con et
 
 El escenario preliminar de preparación supera los mínimos de 1000 registros utilizables y cinco predictores originales útiles. La clase minoritaria también supera los 30 casos recomendados. Con 11 variables candidatas es posible plantear la selección de características mediante un algoritmo genético, utilizando una máscara binaria por predictor original.
 
-Esta ficha documenta unicamente la propuesta de dataset.
+Esta ficha documenta únicamente una propuesta con este dataset.
 
 ## Referencia y licencia
 
 *Iranian Churn* [Conjunto de datos]. (2020). UCI Machine Learning Repository. https://doi.org/10.24432/C5JW3Z
 
-El conjunto de datos original se distribuye bajo CC BY 4.0. Consulta [LICENSE.md](./LICENSE.md) para conocer la atribución y las condiciones de reutilización. Este repositorio es una republicación académica independiente.
-
+El conjunto de datos original se distribuye bajo CC BY 4.0, que permite compartir y adaptar los datos para cualquier propósito, siempre que se otorgue la atribución correspondiente y se cumplan las condiciones de la licencia. Consulta [LICENSE.md](./LICENSE.md) para conocer la atribución y las condiciones de reutilización. Este repositorio es una republicación académica independiente.
